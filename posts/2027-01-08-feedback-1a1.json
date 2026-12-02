@@ -1,0 +1,192 @@
+{
+ "slug": "2027-01-08-feedback-1a1",
+ "formato": "carrossel",
+ "data": "2027-01-08T18:00:00",
+ "pilar": "Gestão na prática",
+ "perfil": "RH",
+ "versao": "v2",
+ "mecanica": "número com fonte + cena de desligamento",
+ "teste": "horário 18h x 10h, semana 1: este carrossel às 18h, o de 04/01 às 10h",
+ "legenda": "Feedback: o funcionário pediu demissão e disse que nunca soube se estava indo bem. Já aconteceu aí?\n\nSó 44% das empresas têm um processo estruturado de feedback. Em 2025 eram 54% (Mapa do RH & DP 2026, Sólides com Offerwise, 401 profissionais de RH e DP). Sem data marcada, a conversa só acontece quando algo dá errado.\n\nNo carrossel: uma pauta de 1:1 em 4 perguntas para a primeira conversa do ano. No Moove, o módulo Feedbacks tem modelos prontos, como Reunião 1:1 e SCI. Na 1:1 você prepara e registra a conversa, e o combinado vai para o PDI do colaborador.\n\nSalve a pauta. Teste 7 dias grátis, sem cartão: moovesales.com.br (link na bio).\n\nMande para quem cuida do RH aí.\n\n#feedback #reuniao1a1 #gestaodepessoas #rh #lideranca",
+ "slides": [
+  {
+   "tipo": "capa",
+   "tema": "light",
+   "kicker": "RH",
+   "titulo": "Ele pediu demissão e disse que nunca recebeu feedback",
+   "destaque": "nunca recebeu feedback",
+   "texto": "Janeiro é mês de marcar a primeira 1:1."
+  },
+  {
+   "tipo": "numero",
+   "tema": "deep",
+   "kicker": "Caiu 10 pontos em 1 ano",
+   "numero": "44%",
+   "titulo": "das empresas têm processo estruturado de feedback. Em 2025, eram 54%.",
+   "chips": [
+    "Mapa do RH & DP 2026, Sólides",
+    "401 profissionais de RH e DP"
+   ]
+  },
+  {
+   "tipo": "conversa",
+   "tema": "mist",
+   "kicker": "Na saída",
+   "titulo": "Sexta, fim do dia",
+   "grupo": "RH e liderança",
+   "sub": "Juliana, você",
+   "mensagens": [
+    {
+     "de": "Juliana",
+     "texto": "O Bruno pediu demissão. Disse que nunca soube se estava indo bem",
+     "hora": "17:40"
+    },
+    {
+     "eu": true,
+     "texto": "Mas eu falava com ele todo dia",
+     "hora": "17:42"
+    },
+    {
+     "de": "Juliana",
+     "texto": "Sobre as tarefas. Sobre ele, quando?",
+     "hora": "17:43"
+    }
+   ]
+  },
+  {
+   "tipo": "versus",
+   "tema": "light",
+   "kicker": "O que muda",
+   "titulo": "Conversa de corredor x reunião 1:1",
+   "antes_titulo": "Corredor",
+   "antes": [
+    "Só quando algo dá errado",
+    "Ninguém anota o combinado",
+    "Some na semana corrida"
+   ],
+   "depois_titulo": "1:1",
+   "depois": [
+    "Data fixa na agenda",
+    "A mesma pauta para todos",
+    "Combinado registrado"
+   ]
+  },
+  {
+   "tipo": "passos",
+   "tema": "deep",
+   "kicker": "Para salvar",
+   "titulo": "Pauta de 1:1 em 4 perguntas",
+   "passos": [
+    {
+     "icone": "smile",
+     "t": "Como foi o mês para você?",
+     "d": "Deixe as tarefas para o fim."
+    },
+    {
+     "icone": "octagon-alert",
+     "t": "O que está travando seu trabalho?",
+     "d": "Anote o que o gestor precisa destravar."
+    },
+    {
+     "icone": "graduation-cap",
+     "t": "O que você quer aprender este ano?",
+     "d": "É o começo do plano de desenvolvimento."
+    },
+    {
+     "icone": "hand-helping",
+     "t": "O que eu posso fazer diferente?",
+     "d": "Feche com o combinado e a próxima data."
+    }
+   ]
+  },
+  {
+   "tipo": "tela",
+   "tema": "light",
+   "kicker": "No Moove",
+   "titulo": "Modelo de 1:1 pronto, em Feedbacks",
+   "destaque": "1:1",
+   "tela": "feedbacks.webp",
+   "recorte": [
+    0.245,
+    0.455,
+    0.495,
+    0.72
+   ],
+   "foco": [
+    0.01,
+    0.68,
+    0.97,
+    0.97
+   ],
+   "pinos": [
+    [
+     0.03,
+     0.64,
+     "Reunião 1:1, com pauta padrão"
+    ],
+    [
+     0.03,
+     0.26,
+     "Elogio / Reconhecimento, para o feedback positivo"
+    ]
+   ]
+  },
+  {
+   "tipo": "icones",
+   "tema": "mist",
+   "kicker": "Feedbacks e PDI",
+   "titulo": "Do feedback ao plano de desenvolvimento",
+   "itens": [
+    {
+     "icone": "message-square",
+     "t": "Feedbacks",
+     "d": "Recebidos, enviados e solicitações"
+    },
+    {
+     "icone": "users",
+     "t": "1:1",
+     "d": "Preparar e registrar a conversa"
+    },
+    {
+     "icone": "target",
+     "t": "PDI",
+     "d": "O combinado vai para um PDI já criado"
+    },
+    {
+     "icone": "clipboard-check",
+     "t": "Avaliação",
+     "d": "Ciclos de avaliação, onde se gera o PDI"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "tema": "lime",
+   "frase": "A 1:1 que você não marcou vira entrevista de desligamento.",
+   "destaque": "entrevista de desligamento",
+   "assinatura": "Moove Gestão"
+  },
+  {
+   "tipo": "cta",
+   "tema": "dark",
+   "kicker": "Teste 7 dias grátis",
+   "titulo": "Feedbacks, 1:1 e PDI no mesmo sistema",
+   "destaque": "no mesmo sistema",
+   "botao": "Link na bio",
+   "enviar": "Mande para quem cuida do RH aí",
+   "texto": "Sem cartão.",
+   "grafismo": false
+  }
+ ],
+ "alt": [
+  "Capa: ele pediu demissão e disse que nunca recebeu feedback; janeiro é o mês de marcar a primeira reunião 1:1 do ano",
+  "44% das empresas têm processo estruturado de feedback; em 2025 eram 54% (Mapa do RH & DP 2026, Sólides, 401 profissionais de RH e DP)",
+  "Conversa ilustrativa com nomes fictícios: o RH conta ao gestor que o funcionário pediu demissão sem nunca saber se estava indo bem",
+  "Comparação: conversa de corredor x reunião 1:1",
+  "Pauta de 1:1 em 4 perguntas para salvar",
+  "Tela real de Modelos de feedback do Moove com o modelo Reunião 1:1 em destaque e o modelo Elogio / Reconhecimento",
+  "Do feedback ao plano de desenvolvimento no Moove: feedbacks, 1:1, PDI e ciclos de avaliação de desempenho",
+  "Frase: a 1:1 que você não marcou vira entrevista de desligamento",
+  "Feedbacks, 1:1 e PDI no mesmo sistema: teste grátis, link na bio"
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "slug": "2027-01-04-propostas-de-dezembro",
+ "formato": "carrossel",
+ "data": "2027-01-04T10:00:00",
+ "pilar": "Gestão na prática",
+ "perfil": "comercial",
+ "versao": "v2",
+ "mecanica": "cena do dia a dia na volta do recesso + enquete (curiosidade da semana: o dinheiro que já está na mesa)",
+ "teste": "horário 18h x 10h, semana 1: este carrossel às 10h, o de 08/01 às 18h",
+ "legenda": "A proposta de dezembro venceu no recesso e ninguém fez o follow-up com o cliente?\n\nAntes de abrir lista nova em janeiro, olhe o que já está na mesa: a proposta enviada em dezembro, o cliente que pediu para falar \"depois das festas\", a validade que passou no meio do recesso.\n\nNo carrossel: o checklist para revisar as propostas na primeira semana do ano. No Moove, Cotações & Orçamentos mostra o status de cada proposta (Rascunho, Enviada, Aprovada) com valor, data e validade, e a cotação pode ficar vinculada ao negócio do CRM, onde o retorno fica registrado na aba Atividades.\n\nSalve para usar hoje. Teste 7 dias grátis, sem cartão: moovesales.com.br (link na bio).\n\nMande para quem cuida do comercial aí.\n\n#followup #propostacomercial #gestaocomercial #vendasb2b #crm",
+ "slides": [
+  {
+   "tipo": "capa",
+   "tema": "lime",
+   "tipografia": "condensada",
+   "kicker": "Comercial",
+   "titulo": "A proposta venceu no recesso. Quem ligou para o cliente?",
+   "destaque": "venceu",
+   "texto": "Antes de prospectar em janeiro, olhe o que você já mandou."
+  },
+  {
+   "tipo": "conversa",
+   "tema": "mist",
+   "kicker": "Primeira segunda do ano",
+   "titulo": "Segunda, 04/01, 9h",
+   "grupo": "Time Comercial",
+   "sub": "5 participantes",
+   "mensagens": [
+    {
+     "de": "Paula",
+     "texto": "A proposta da clínica, alguém retornou?",
+     "hora": "09:05"
+    },
+    {
+     "de": "Diego",
+     "texto": "Mandei dia 18 e saí de férias",
+     "hora": "09:07",
+     "cor": "#B4540A"
+    },
+    {
+     "de": "Paula",
+     "texto": "A validade era dia 30",
+     "hora": "09:08"
+    },
+    {
+     "eu": true,
+     "texto": "Vou ligar agora",
+     "hora": "09:09"
+    }
+   ]
+  },
+  {
+   "tipo": "enquete",
+   "tema": "light",
+   "kicker": "Teste rápido",
+   "titulo": "Quantas propostas de dezembro estão sem resposta?",
+   "opcoes": [
+    "Nenhuma, falamos com todos",
+    "De uma a cinco",
+    "Mais de cinco",
+    "Não sei dizer"
+   ],
+   "texto": "Responda com a letra nos comentários."
+  },
+  {
+   "tipo": "versus",
+   "tema": "deep",
+   "kicker": "O que muda",
+   "titulo": "Proposta esquecida x proposta acompanhada",
+   "antes_titulo": "Esquecida",
+   "antes": [
+    "Status na cabeça do vendedor",
+    "Validade vence sem ninguém ver",
+    "Retorno só quando o cliente lembra"
+   ],
+   "depois_titulo": "Acompanhada",
+   "depois": [
+    "Status de cada proposta na lista",
+    "Validade ao lado do valor",
+    "Retorno registrado nas Atividades do negócio"
+   ]
+  },
+  {
+   "tipo": "tela",
+   "tema": "light",
+   "kicker": "Cotações & Orçamentos",
+   "titulo": "Status e validade de cada proposta, na mesma lista",
+   "destaque": "validade",
+   "tela": "cotacoes.webp",
+   "recorte": [
+    0.365,
+    0.42,
+    0.86,
+    0.845
+   ],
+   "foco": [
+    0.0,
+    0.575,
+    0.14,
+    0.92
+   ],
+   "pinos": [
+    [
+     0.2,
+     0.055,
+     "Enviada: proposta esperando resposta"
+    ],
+    [
+     0.735,
+     0.055,
+     "Validade: o dia em que a proposta vence"
+    ]
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "tema": "mist",
+   "kicker": "Para salvar",
+   "titulo": "Revise antes de prospectar",
+   "itens": [
+    "Filtre as propostas com status Enviada",
+    "Separe as que venceram ou vencem esta semana",
+    "Ligue primeiro para as de maior valor",
+    "Envie de novo com validade atualizada",
+    "Combine a data do próximo contato"
+   ],
+   "texto": "Faça isso na segunda de manhã, antes de abrir lista nova."
+  },
+  {
+   "tipo": "icones",
+   "tema": "light",
+   "kicker": "No Moove",
+   "titulo": "Para não perder o retorno",
+   "itens": [
+    {
+     "icone": "filter",
+     "t": "Filtro por status",
+     "d": "Veja só as propostas Enviadas"
+    },
+    {
+     "icone": "link",
+     "t": "Negócio do CRM",
+     "d": "Vincule a cotação a um negócio ou crie um novo"
+    },
+    {
+     "icone": "calendar-check",
+     "t": "Aba Atividades",
+     "d": "Registre o retorno na ficha do negócio"
+    },
+    {
+     "icone": "inbox",
+     "t": "Aba Solicitações",
+     "d": "Acompanhe as respostas"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "tema": "deep",
+   "frase": "Proposta sem data de retorno vira proposta esquecida.",
+   "destaque": "proposta esquecida",
+   "assinatura": "Moove Gestão"
+  },
+  {
+   "tipo": "cta",
+   "tema": "dark",
+   "kicker": "Teste 7 dias grátis",
+   "titulo": "Cada proposta com status e validade à vista",
+   "destaque": "à vista",
+   "botao": "Link na bio",
+   "enviar": "Mande para quem cuida do comercial",
+   "texto": "Sem cartão."
+  }
+ ],
+ "alt": [
+  "Capa: a proposta venceu no recesso, quem ligou para o cliente? Follow-up de proposta comercial em janeiro",
+  "Conversa ilustrativa com nomes fictícios: na segunda, 04/01, o time descobre que a proposta da clínica venceu em 30/12 sem retorno",
+  "Enquete: quantas propostas de dezembro estão sem resposta? Nenhuma, de uma a cinco, mais de cinco ou não sei dizer",
+  "Comparação: proposta esquecida x proposta acompanhada",
+  "Tela real de Cotações & Orçamentos do Moove com as propostas Enviadas em destaque e a coluna de validade",
+  "Checklist para salvar: revise as propostas de dezembro antes de prospectar",
+  "Para não perder o retorno no Moove: filtro por status, vínculo com o negócio do CRM, aba Atividades e aba Solicitações",
+  "Frase: proposta sem data de retorno vira proposta esquecida",
+  "Cada proposta com status e validade à vista: teste grátis, link na bio"
+ ]
+}
