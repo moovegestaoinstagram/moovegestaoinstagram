@@ -27,3 +27,13 @@ conta,2026-11-23,semana 09/11-22/11,,,,,,,,,,,,,,,"seguidores=1 (sem ganho/perda
 2026-W49,2026-11-30,2026-11-02-planilha,2026-11-02 10:05,carrossel,Gestão na prática,668,1,,1,0,0,0,0,,,n/d,1 curtida; mediana da conta = 0; P indefinido
 2026-W49,2026-11-30,fora-do-agente-2026-11-26-imagem,2026-11-26 14:28,imagem,n/d,88,1,,0,0,0,0,0,,,n/d,"imagem única fora do registro do agente e do planner do Metricool (legenda de apresentação da marca); fora do cálculo de pesos"
 conta,2026-11-30,semana 23/11-29/11,,,,,,,,,,,,,,,"seguidores=1 (sem ganho/perda); alcance diário 0 exceto 27/11 = 1; 1 post publicado fora do agente em 26/11 (imagem); concorrentes cadastrados=0; CRM não lido (conector Moove Gestão precisa ser reconectado); site moovesales.com.br não alcançável nesta execução (preços não conferidos)"
+2026-W50,2026-12-07,2026-10-28-planos,2026-10-28 19:05,carrossel,Oferta,948,1,,0,0,0,0,0,,,n/d,mediana da conta = 0; P indefinido
+2026-W50,2026-12-07,2026-10-28-como-comecar,2026-10-28 19:17,carrossel,Moove em ação,948,1,,0,0,0,0,0,,,n/d,mediana da conta = 0; P indefinido
+2026-W50,2026-12-07,2026-10-28-prazer-moove,2026-10-28 19:32,carrossel,Prova e bastidores,947,1,,0,0,0,0,0,,,n/d,mediana da conta = 0; P indefinido
+2026-W50,2026-12-07,2026-10-29-moove-em-15s,2026-10-29 10:04,reel,Moove em ação,933,2,2,0,0,0,0,,,6.0,n/d,"motor antigo; taxa de visualização 50%; skip rate 50%; retenção não disponível"
+2026-W50,2026-12-07,2026-10-30-tirar-do-whatsapp,2026-10-30 10:07,carrossel,Gestão na prática,909,1,,0,0,0,0,0,,,n/d,mediana da conta = 0; P indefinido
+2026-W50,2026-12-07,2026-11-02-planilha,2026-11-02 10:05,carrossel,Gestão na prática,837,1,,1,0,0,0,0,,,n/d,1 curtida; mediana da conta = 0; P indefinido
+2026-W50,2026-12-07,fora-do-agente-2026-11-26-imagem,2026-11-26 14:28,imagem,n/d,257,1,,0,0,0,0,0,,,n/d,fora do cálculo de pesos
+2026-W50,2026-12-07,2026-12-02-distribuicao-leads-hf,2026-12-02 10:02,reel,Moove em ação,117,1,4,0,0,0,0,,,11.5,n/d,"HyperFrames (1º); 4 visualizações; taxa de visualização 50%; skip rate 50%; retenção não disponível; tempo médio 11,5 s x 6,0 s do motor antigo (amostra 1x1)"
+2026-W50,2026-12-07,2026-12-04-quantos-sistemas,2026-12-04 10:03,carrossel,Prova e bastidores,69,0,,0,0,0,0,0,,,n/d,menos de 72h na coleta; fica para a próxima análise
+conta,2026-12-07,semana 30/11-06/12,,,,,,,,,,,,,,,"seguidores=1 (sem ganho/perda); alcance diário 0,0,1,1,0,0 (30/11-05/12; 06/12 sem dado); publicados: Reels 02/12, story 03/12, carrossel 04/12; concorrentes cadastrados=0; CRM: origem Instagram não existe, 0 negócios com Instagram no nome; site moovesales.com.br bloqueado (proxy 403), preços não conferidos"
