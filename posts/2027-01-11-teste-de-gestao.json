@@ -1,0 +1,175 @@
+{
+ "slug": "2027-01-11-teste-de-gestao",
+ "formato": "carrossel",
+ "data": "2027-01-11T18:00:00",
+ "pilar": "Gestão na prática",
+ "perfil": "dono",
+ "versao": "v2",
+ "mecanica": "teste rápido com pontuação (curiosidade da semana: quantos pontos a empresa faz)",
+ "teste": "horário 18h x 10h, semana 2: este carrossel às 18h, o de 15/01 às 10h (invertido da semana 1)",
+ "legenda": "Teste de gestão empresarial: 8 perguntas, 1 ponto por sim. Quantos pontos a sua empresa faz?\n\nSão perguntas sobre vendas, pessoas, operação e números que o dono deveria responder sem ligar para ninguém: quantos negócios estão abertos, quem tem férias vencendo, quem cuida de cada tarefa, se o mês vai bater a meta.\n\nNo carrossel: as 8 perguntas, a tabela de pontos e por onde começar. No Moove, cada resposta tem um lugar: funil do CRM, WhatsApp com meta de primeira resposta, férias, ponto, tarefas, POPs e metas.\n\nTeste 7 dias grátis, sem cartão: moovesales.com.br (link na bio).\n\nMande para o seu sócio fazer o teste também.\n\n#gestaoempresarial #donodeempresa #gestaodeequipes #pme #empreendedorismo",
+ "slides": [
+  {
+   "tipo": "capa",
+   "tema": "deep",
+   "kicker": "Teste rápido",
+   "titulo": "8 perguntas de gestão. Quantos pontos sua empresa faz?",
+   "destaque": "Quantos pontos",
+   "texto": "1 ponto por sim. Leva 2 minutos."
+  },
+  {
+   "tipo": "enquete",
+   "tema": "light",
+   "kicker": "Antes de começar",
+   "titulo": "Chute: quantos pontos sua empresa faz de 8?",
+   "opcoes": [
+    "0 a 3 pontos",
+    "4 a 6 pontos",
+    "7 ou 8 pontos"
+   ],
+   "texto": "Responda com a letra nos comentários e confira no slide 5."
+  },
+  {
+   "tipo": "checklist",
+   "tema": "mist",
+   "kicker": "Vendas e pessoas",
+   "titulo": "1 ponto para cada sim",
+   "salvar": false,
+   "itens": [
+    "Sei quantos negócios estão abertos sem perguntar",
+    "Todo cliente que chamou ontem já tem resposta",
+    "Sei quem tem férias vencendo nos próximos meses",
+    "O ponto do mês fecha sem planilha paralela"
+   ],
+   "texto": "Anote os pontos e siga para as próximas 4."
+  },
+  {
+   "tipo": "checklist",
+   "tema": "light",
+   "kicker": "Operação e números",
+   "titulo": "Mais 4 pontos possíveis",
+   "itens": [
+    "Cada tarefa da semana tem responsável e prazo",
+    "Os processos principais estão escritos",
+    "O time sabe qual é a meta do mês",
+    "Sei hoje se o mês vai bater a meta"
+   ],
+   "texto": "Some tudo e veja o resultado no próximo slide.",
+   "salvar": false
+  },
+  {
+   "tipo": "tabela",
+   "tema": "mist",
+   "kicker": "Resultado",
+   "titulo": "Onde sua empresa está",
+   "colunas": [
+    "Pontos",
+    "Como está",
+    "Comece por"
+   ],
+   "linhas": [
+    [
+     "0 a 3",
+     "Tudo passa por você",
+     "Uma área por mês"
+    ],
+    [
+     "4 a 6",
+     "Metade anda sozinha",
+     "A área com menos pontos"
+    ],
+    [
+     "7 ou 8",
+     "Gestão rodando",
+     "Refazer o teste a cada trimestre"
+    ]
+   ]
+  },
+  {
+   "tipo": "icones",
+   "tema": "light",
+   "kicker": "No Moove",
+   "titulo": "Cada pergunta tem um lugar",
+   "itens": [
+    {
+     "icone": "kanban",
+     "t": "Funil do CRM",
+     "d": "Negócios abertos por etapa"
+    },
+    {
+     "icone": "message-circle",
+     "t": "WhatsApp",
+     "d": "Meta de primeira resposta"
+    },
+    {
+     "icone": "calendar-check",
+     "t": "Férias e ponto",
+     "d": "Data limite e espelho do mês"
+    },
+    {
+     "icone": "target",
+     "t": "Tarefas, POPs e metas",
+     "d": "Prazo, processo escrito e progresso"
+    }
+   ]
+  },
+  {
+   "tipo": "tela",
+   "tema": "mist",
+   "kicker": "Tarefas e Projetos",
+   "titulo": "Atrasadas e responsável na mesma tela",
+   "destaque": "Atrasadas",
+   "texto": "Tela com dados de demonstração.",
+   "tela": "tarefas.webp",
+   "recorte": [
+    0.02,
+    0.15,
+    0.5,
+    0.58
+   ],
+   "foco": [
+    0.51,
+    0.09,
+    0.735,
+    0.45
+   ],
+   "pinos": [
+    [
+     0.71,
+     0.07,
+     "Atrasadas: o que passou do prazo"
+    ],
+    [
+     0.69,
+     0.5,
+     "Metas: aba dentro de Tarefas e Projetos"
+    ],
+    [
+     0.765,
+     0.94,
+     "Filtro por responsável"
+    ]
+   ]
+  },
+  {
+   "tipo": "cta",
+   "tema": "dark",
+   "kicker": "Teste 7 dias grátis",
+   "titulo": "Comece pela área que perdeu mais pontos",
+   "destaque": "perdeu mais pontos",
+   "botao": "Link na bio",
+   "enviar": "Mande para o seu sócio fazer o teste",
+   "texto": "Sem cartão."
+  }
+ ],
+ "alt": [
+  "Capa: teste de gestão empresarial com 8 perguntas, quantos pontos sua empresa faz? 1 ponto por sim",
+  "Enquete: chute quantos pontos sua empresa faz de 8, de 0 a 3, de 4 a 6 ou 7 ou 8",
+  "Teste de gestão, vendas e pessoas: negócios abertos, clientes respondidos, férias vencendo e ponto sem planilha paralela",
+  "Teste de gestão, operação e números: tarefas com responsável e prazo, processos escritos, meta do mês conhecida e previsão de bater a meta",
+  "Tabela de resultado do teste de gestão: 0 a 3 pontos, 4 a 6 pontos e 7 ou 8 pontos, com por onde começar",
+  "No Moove, cada pergunta tem um lugar: funil do CRM, WhatsApp, férias e ponto, tarefas, POPs e metas",
+  "Tela real de Tarefas e Projetos do Moove, com dados de demonstração: indicador de tarefas atrasadas, aba Metas e filtro por responsável",
+  "Teste de gestão: comece pela área que perdeu mais pontos, teste grátis, link na bio"
+ ]
+}

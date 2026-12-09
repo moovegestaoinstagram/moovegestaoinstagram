@@ -1,0 +1,148 @@
+{
+ "slug": "2027-01-15-pesquisa-de-clima",
+ "formato": "carrossel",
+ "data": "2027-01-15T10:00:00",
+ "pilar": "Gestão na prática",
+ "perfil": "RH",
+ "versao": "v2",
+ "mecanica": "pergunta de eNPS na capa + conta do eNPS numa nota de celular",
+ "teste": "horário 18h x 10h, semana 2: este carrossel às 10h, o de 11/01 às 18h (invertido da semana 1)",
+ "legenda": "Pesquisa de clima e eNPS: de 0 a 10, sua equipe indicaria a empresa para um amigo trabalhar?\n\nJaneiro é um bom mês para perguntar, com o time de volta do recesso e o ano ainda no começo. A conta do eNPS é simples: a porcentagem de quem deu 9 ou 10 menos a de quem deu de 0 a 6.\n\nNo Moove, em Pesquisas, você usa modelos como Clima e E-NPS, define a identificação ou o anonimato e consulta os resultados com taxa de resposta e insights da IA.\n\nTeste 7 dias grátis, sem cartão: moovesales.com.br (link na bio).\n\nMande para quem cuida do RH aí.\n\n#pesquisadeclima #enps #rh #gestaodepessoas #climaorganizacional",
+ "slides": [
+  {
+   "tipo": "capa",
+   "tema": "mist",
+   "kicker": "RH",
+   "titulo": "Sua equipe indicaria a empresa para um amigo?",
+   "destaque": "indicaria",
+   "texto": "Se você não sabe a resposta, ninguém perguntou para a equipe."
+  },
+  {
+   "tipo": "nota",
+   "tema": "light",
+   "kicker": "Conta do eNPS",
+   "titulo": "Quem deu 7 ou 8 não entra na conta",
+   "nota_titulo": "eNPS da equipe",
+   "data": "Sexta-feira, 15/01",
+   "nota_texto": "10 pessoas responderam\n5 deram 9 ou 10 → 50%\n2 deram de 0 a 6 → 20%\n3 deram 7 ou 8 (não entram)\n\n50% − 20% = eNPS 30"
+  },
+  {
+   "tipo": "versus",
+   "tema": "deep",
+   "kicker": "O que muda",
+   "titulo": "Pesquisa de gaveta x pesquisa que vira ação",
+   "antes_titulo": "De gaveta",
+   "antes": [
+    "Ninguém sabe se é anônima",
+    "Resultado fica com a diretoria",
+    "Nada muda e ninguém explica"
+   ],
+   "depois_titulo": "Que vira ação",
+   "depois": [
+    "A regra de identificação vai no convite",
+    "O time vê o resultado",
+    "Uma ação escolhida, com prazo"
+   ]
+  },
+  {
+   "tipo": "tela",
+   "tema": "light",
+   "kicker": "Pesquisas",
+   "titulo": "O eNPS já sai calculado no resultado",
+   "destaque": "calculado",
+   "tela": "surveys.webp",
+   "recorte": [
+    0.42,
+    0.79,
+    0.6,
+    0.95
+   ],
+   "foco": [
+    0.04,
+    0.15,
+    0.43,
+    0.88
+   ],
+   "pinos": [
+    [
+     0.52,
+     0.16,
+     "Score NPS calculado no resultado"
+    ],
+    [
+     0.92,
+     0.42,
+     "Média das notas de 0 a 10"
+    ]
+   ],
+   "texto": "Tela com dados de demonstração."
+  },
+  {
+   "tipo": "passos",
+   "tema": "mist",
+   "kicker": "Para salvar",
+   "titulo": "Pesquisa de clima em 4 passos",
+   "passos": [
+    {
+     "icone": "clipboard-list",
+     "t": "Escolha o modelo",
+     "d": "Modelo Clima ou E-NPS, ou as suas perguntas"
+    },
+    {
+     "icone": "eye-off",
+     "t": "Decida se é anônima",
+     "d": "E diga isso no convite"
+    },
+    {
+     "icone": "calendar-clock",
+     "t": "Dê um prazo",
+     "d": "Avise no convite o dia em que fecha"
+    },
+    {
+     "icone": "presentation",
+     "t": "Mostre o resultado",
+     "d": "E escolha uma ação com o time"
+    }
+   ]
+  },
+  {
+   "tipo": "enquete",
+   "tema": "light",
+   "kicker": "Conta pra gente",
+   "titulo": "Quando foi a última pesquisa de clima aí?",
+   "opcoes": [
+    "Em 2026",
+    "Antes de 2026",
+    "Nunca fizemos"
+   ],
+   "texto": "Responda com a letra nos comentários."
+  },
+  {
+   "tipo": "frase",
+   "tema": "lime",
+   "frase": "Pesquisa sem retorno ao time ensina a não responder a próxima.",
+   "destaque": "não responder",
+   "assinatura": "Moove Gestão"
+  },
+  {
+   "tipo": "cta",
+   "tema": "dark",
+   "kicker": "Teste 7 dias grátis",
+   "titulo": "Pesquisa de clima com eNPS no Moove",
+   "destaque": "eNPS",
+   "botao": "Link na bio",
+   "enviar": "Mande para quem cuida do RH",
+   "texto": "Sem cartão."
+  }
+ ],
+ "alt": [
+  "Capa: pesquisa de clima, sua equipe indicaria a empresa para um amigo? A pergunta do eNPS",
+  "Nota de celular com a conta do eNPS: quem deu 7 ou 8 não entra; 50% de promotores menos 20% de detratores, eNPS 30",
+  "Comparação: pesquisa de clima de gaveta x pesquisa que vira ação",
+  "Tela real de resultados de Pesquisas do Moove, com dados de demonstração: Score NPS calculado e média das notas",
+  "Pesquisa de clima em 4 passos para salvar: escolher o modelo, decidir se é anônima, dar um prazo e mostrar o resultado",
+  "Enquete: quando foi a última pesquisa de clima na sua empresa?",
+  "Frase: pesquisa sem retorno ao time ensina a não responder a próxima",
+  "Pesquisa de clima com eNPS no Moove: teste grátis, link na bio"
+ ]
+}

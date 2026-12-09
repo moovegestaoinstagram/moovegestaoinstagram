@@ -1,0 +1,19 @@
+{
+ "slug": "stories/2027-01-14-1000",
+ "formato": "stories",
+ "serie": "",
+ "data": "2027-01-14T10:00:00",
+ "tipo_publicacao": "story",
+ "slides": [
+  {
+   "tipo": "cta",
+   "tema": "dark",
+   "kicker": "Teste rápido",
+   "titulo": "Quantos pontos sua empresa fez no teste de gestão?",
+   "destaque": "Quantos pontos",
+   "texto": "As 8 perguntas estão no carrossel de 11/01.",
+   "botao": "O teste está no perfil",
+   "rodape": ""
+  }
+ ]
+}
