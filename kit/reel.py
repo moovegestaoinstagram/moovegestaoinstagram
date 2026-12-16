@@ -108,6 +108,7 @@ def main():
         print(r.stdout[-3000:], r.stderr[-3000:])
         sys.exit("render falhou")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(capa_t), "-i", str(mp4), "-frames:v", "1",
+                    "-vf", "scale=in_color_matrix=bt709:out_color_matrix=bt601:in_range=tv:out_range=pc,format=yuvj420p",  # capa com a mesma cor do vídeo
                     "-q:v", "2", str(out / "capa.jpg")], check=True)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
                                capture_output=True, text=True).stdout.strip())

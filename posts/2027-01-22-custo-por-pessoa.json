@@ -1,0 +1,168 @@
+{
+ "slug": "2027-01-22-custo-por-pessoa",
+ "formato": "carrossel",
+ "data": "2027-01-22T10:00:00",
+ "pilar": "Oferta",
+ "perfil": "dono",
+ "versao": "v2",
+ "mecanica": "preço oficial dividido por pessoa e por dia, com a conta aberta",
+ "legenda": "Quanto custa um sistema de gestão por pessoa da equipe? No Moove Growth, 77 centavos por dia.\n\nA conta: R$ 4.199 no plano anual, divididos por 15 usuários e por 365 dias. Vale com os 15 usuários em uso. Com menos gente, o valor por pessoa sobe.\n\nNo carrossel, a mesma conta para os quatro planos e uma nota para você preencher com as mensalidades que paga hoje.\n\nA partir de R$ 159/mês no plano anual (R$ 1.909/ano, até 5 usuários). O Growth, mais popular, sai a R$ 349/mês no plano anual (R$ 4.199/ano). Todos têm 7 dias grátis, sem cartão e sem fidelidade: moovesales.com.br (link na bio).\n\nMande para o seu sócio fazer a conta com você.\n\n#sistemadegestao #gestaoempresarial #donodeempresa #crm #pme",
+ "slides": [
+  {
+   "tipo": "capa",
+   "tema": "deep",
+   "kicker": "Conta aberta",
+   "titulo": "Seu sistema de gestão custa mais que R$ 0,77 por pessoa ao dia?",
+   "destaque": "R$ 0,77",
+   "texto": "A conta do Moove Growth, no plano anual com 15 usuários."
+  },
+  {
+   "tipo": "numero",
+   "tema": "light",
+   "kicker": "De onde sai",
+   "numero": "77",
+   "unidade": "centavos",
+   "titulo": "por pessoa, por dia, com a equipe de 15 usando",
+   "chips": [
+    "R$ 4.199 no ano",
+    "÷ 15 usuários",
+    "÷ 365 dias"
+   ]
+  },
+  {
+   "tipo": "tabela",
+   "tema": "mist",
+   "kicker": "Os 4 planos",
+   "titulo": "Preço por pessoa ao mês",
+   "colunas": [
+    "Plano",
+    "Cobrança anual",
+    "Pessoa/mês"
+   ],
+   "linhas": [
+    [
+     "Starter, até 5",
+     "R$ 1.909",
+     "R$ 32"
+    ],
+    [
+     "Growth, até 15",
+     "R$ 4.199",
+     "R$ 23"
+    ],
+    [
+     "Business, até 40",
+     "R$ 7.199",
+     "R$ 15"
+    ],
+    [
+     "Enterprise, até 100",
+     "R$ 14.399",
+     "R$ 12"
+    ]
+   ],
+   "texto": "Valor arredondado, no plano anual, com todos os usuários do plano em uso."
+  },
+  {
+   "tipo": "nota",
+   "tema": "deep",
+   "kicker": "Sua vez",
+   "titulo": "Some o que você paga hoje",
+   "nota_titulo": "Mensalidades da empresa",
+   "data": "Sexta-feira, 22/01",
+   "nota_texto": "CRM: R$ ___\nAtendimento no WhatsApp: R$ ___\nTarefas e projetos: R$ ___\nPonto e férias: R$ ___\nAssinatura de contratos: R$ ___\n\nTotal ÷ pessoas = R$ ___ por mês\nGrowth, com 15 usuários: R$ 23 por mês"
+  },
+  {
+   "tipo": "icones",
+   "tema": "light",
+   "kicker": "No mesmo sistema",
+   "titulo": "O que o Moove reúne",
+   "itens": [
+    {
+     "icone": "kanban",
+     "t": "Vendas",
+     "d": "CRM, cotações e assinatura eletrônica"
+    },
+    {
+     "icone": "message-circle",
+     "t": "WhatsApp",
+     "d": "No Growth, 1 número e 200 créditos de IA por mês"
+    },
+    {
+     "icone": "list-checks",
+     "t": "Operação",
+     "d": "Tarefas, projetos e aprovação de pedidos"
+    },
+    {
+     "icone": "users",
+     "t": "RH",
+     "d": "Ponto, férias e admissão"
+    }
+   ]
+  },
+  {
+   "tipo": "tela",
+   "tema": "mist",
+   "kicker": "Menu do sistema",
+   "titulo": "Vendas, compras e contratos no mesmo menu",
+   "destaque": "no mesmo menu",
+   "tela": "crm-pipeline.webp",
+   "recorte": [
+    0.012,
+    0.452,
+    0.145,
+    0.812
+   ],
+   "pinos": [
+    [
+     0.93,
+     0.21,
+     "CRM, com o funil de vendas"
+    ],
+    [
+     0.93,
+     0.565,
+     "Aprovação de pedidos de compra"
+    ],
+    [
+     0.93,
+     0.925,
+     "Assinatura dos contratos"
+    ]
+   ]
+  },
+  {
+   "tipo": "enquete",
+   "tema": "light",
+   "kicker": "Qual é o seu",
+   "titulo": "Quantas pessoas usariam o sistema aí?",
+   "opcoes": [
+    "Até 5 (Starter)",
+    "De 6 a 15 (Growth)",
+    "De 16 a 40 (Business)",
+    "De 41 a 100 (Enterprise)"
+   ],
+   "texto": "Responda com a letra nos comentários."
+  },
+  {
+   "tipo": "cta",
+   "tema": "dark",
+   "kicker": "7 dias grátis",
+   "titulo": "Teste com a sua equipe antes de decidir",
+   "destaque": "antes de decidir",
+   "texto": "Sem cartão e sem fidelidade.",
+   "botao": "Link na bio",
+   "enviar": "Mande para o seu sócio fazer a conta"
+  }
+ ],
+ "alt": [
+  "Capa: seu sistema de gestão custa mais que R$ 0,77 por pessoa ao dia? Conta do Moove Growth no plano anual com 15 usuários",
+  "Número: 77 centavos por pessoa, por dia: R$ 4.199 no ano divididos por 15 usuários e 365 dias",
+  "Tabela de preço do sistema de gestão Moove por pessoa ao mês no plano anual: Starter R$ 32, Growth R$ 23, Business R$ 15, Enterprise R$ 12",
+  "Nota de celular para preencher com as mensalidades de sistemas que a empresa paga hoje",
+  "O que o sistema de gestão Moove reúne: vendas, WhatsApp, operação e RH",
+  "Tela real do menu do Moove com CRM, Aprovação de Pedidos e Assinatura Eletrônica",
+  "Enquete: quantas pessoas usariam o sistema de gestão aí? De até 5 a 100, com o plano de cada faixa",
+  "Sistema de gestão: teste com a sua equipe por 7 dias, sem cartão, link na bio"
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "slug": "2027-01-18-meta-de-janeiro",
+ "formato": "carrossel",
+ "data": "2027-01-18T10:00:00",
+ "pilar": "Gestão na prática",
+ "perfil": "comercial",
+ "versao": "v2",
+ "mecanica": "contagem regressiva real do mês + conta do ritmo numa nota (curiosidade da semana)",
+ "legenda": "Meta de vendas de janeiro: restam 10 dias úteis, contando hoje (desconte se houver feriado na sua cidade). Quanto falta para a sua?\n\nA conta leva um minuto. Meta menos o que já foi vendido, dividido pelos dias que sobram. No exemplo do carrossel, o time vendeu R$ 40 mil de R$ 100 mil na primeira metade do mês. Para fechar, precisa sair de R$ 4 mil para R$ 6 mil por dia.\n\nDepois, compare o que falta com o valor que está em negociação. Nem todo negócio aberto fecha. Se o total não cobre a diferença com folga, o time precisa prospectar ainda nesta semana.\n\nNo Moove, o CRM soma o valor total e o valor ganho do funil, e o Dashboard mostra o valor em negociação e quanto há em cada etapa.\n\nTeste 7 dias grátis, sem cartão: moovesales.com.br (link na bio).\n\nMande para quem cuida do comercial aí.\n\n#metadevendas #gestaocomercial #funildevendas #vendasb2b #crm",
+ "slides": [
+  {
+   "tipo": "capa",
+   "tema": "dark",
+   "tipografia": "condensada",
+   "kicker": "Comercial",
+   "titulo": "Restam 10 dias úteis em janeiro. Quanto falta da meta?",
+   "destaque": "Quanto falta da meta?",
+   "texto": "Contando hoje, 18/01, sem feriado local."
+  },
+  {
+   "tipo": "numero",
+   "tema": "light",
+   "kicker": "Metade do mês",
+   "numero": "50%",
+   "titulo": "dos dias úteis de janeiro já passaram. Das vendas também?",
+   "chips": [
+    "10 de 20 dias úteis",
+    "De 04 a 29/01"
+   ]
+  },
+  {
+   "tipo": "conversa",
+   "tema": "mist",
+   "kicker": "Reunião de segunda",
+   "titulo": "A resposta leva o dia inteiro",
+   "grupo": "Time Comercial",
+   "sub": "4 participantes",
+   "mensagens": [
+    {
+     "de": "Sandra",
+     "texto": "Quanto falta pra meta de janeiro?",
+     "hora": "09:05"
+    },
+    {
+     "de": "Leo",
+     "texto": "Vou somar a planilha e te falo",
+     "hora": "09:07",
+     "cor": "#B45309"
+    },
+    {
+     "de": "Leo",
+     "texto": "Deu 40 mil. Falta conferir dois pedidos",
+     "hora": "16:40",
+     "cor": "#B45309"
+    },
+    {
+     "eu": true,
+     "texto": "E quanto tem em negociação?",
+     "hora": "16:42"
+    }
+   ]
+  },
+  {
+   "tipo": "nota",
+   "tema": "deep",
+   "kicker": "A conta do ritmo",
+   "titulo": "De R$ 4 mil a R$ 6 mil por dia",
+   "nota_titulo": "Meta de janeiro (exemplo)",
+   "data": "Segunda-feira, 18/01",
+   "nota_texto": "Meta: R$ 100 mil\nVendido em 10 dias: R$ 40 mil\nRitmo até aqui: R$ 4 mil por dia\n\nFalta: R$ 60 mil\n60 mil ÷ 10 dias = R$ 6 mil por dia"
+  },
+  {
+   "tipo": "passos",
+   "tema": "light",
+   "kicker": "Para salvar",
+   "titulo": "Reunião de meta em 15 minutos",
+   "passos": [
+    {
+     "icone": "target",
+     "t": "Quanto falta",
+     "d": "Meta do mês menos o que já foi vendido"
+    },
+    {
+     "icone": "calendar-days",
+     "t": "Quanto por dia",
+     "d": "O que falta dividido pelos dias úteis"
+    },
+    {
+     "icone": "scale",
+     "t": "O funil cobre?",
+     "d": "Nem tudo fecha: compare e conte com folga"
+    },
+    {
+     "icone": "phone",
+     "t": "Quem liga para quem",
+     "d": "Cinco negócios, com responsável e data"
+    }
+   ]
+  },
+  {
+   "tipo": "tela",
+   "tema": "mist",
+   "kicker": "Dashboard",
+   "titulo": "O valor em negociação já vem somado",
+   "destaque": "já vem somado",
+   "texto": "Tela com dados de demonstração.",
+   "tela": "dashboard.webp",
+   "recorte": [
+    0.434,
+    0.305,
+    0.706,
+    0.55
+   ],
+   "foco": [
+    0.05,
+    0.4,
+    0.56,
+    0.76
+   ],
+   "pinos": [
+    [
+     0.66,
+     0.55,
+     "Soma dos valores estimados dos negócios"
+    ]
+   ]
+  },
+  {
+   "tipo": "icones",
+   "tema": "light",
+   "kicker": "CRM e Dashboard",
+   "titulo": "Onde ver no Moove",
+   "itens": [
+    {
+     "icone": "trophy",
+     "t": "Valor ganho",
+     "d": "No topo do CRM"
+    },
+    {
+     "icone": "kanban",
+     "t": "Valor por etapa",
+     "d": "No funil e no Dashboard"
+    },
+    {
+     "icone": "user-check",
+     "t": "Por responsável",
+     "d": "Filtro no CRM"
+    },
+    {
+     "icone": "clipboard-check",
+     "t": "Retorno marcado",
+     "d": "Aba Atividades do negócio"
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "tema": "lime",
+   "kicker": "Teste 7 dias grátis",
+   "titulo": "Abra a próxima reunião com os números na mão",
+   "texto": "Sem cartão e sem fidelidade.",
+   "botao": "Link na bio",
+   "enviar": "Mande para o time comercial"
+  }
+ ],
+ "alt": [
+  "Capa: meta de vendas, restam 10 dias úteis em janeiro, quanto falta da meta?",
+  "Número: 50% dos dias úteis de janeiro de 2027 já passaram, 10 de 20, de 04 a 29/01",
+  "Conversa ilustrativa do time comercial: a resposta sobre quanto falta da meta de vendas sai só às 16h40",
+  "Nota de celular com exemplo da conta da meta de vendas: faltam R$ 60 mil em 10 dias, R$ 6 mil por dia",
+  "Reunião de 15 minutos em 4 passos para salvar: quanto falta, quanto por dia, o funil cobre, quem liga para quem",
+  "Tela real do Dashboard do Moove, com dados de demonstração: indicador Valor em negociação somado",
+  "Onde ver no Moove: valor ganho, valor por etapa, filtro por responsável e aba Atividades",
+  "Meta de vendas: abra a próxima reunião com os números na mão, teste grátis, link na bio"
+ ]
+}

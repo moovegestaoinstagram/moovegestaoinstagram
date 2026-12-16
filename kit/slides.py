@@ -198,5 +198,5 @@ def corpo(s, i, n, reel, story, tela_src):
         inner = f"<div class='cond'>{inner}</div>"
 
     if not reel and tipo in ("checklist", "tabela", "passos") and s.get("salvar", True):
-        rod = f"<span class='send' style='margin-top:0;font-size:28px'>{SAVE}<span>Salve para consultar</span></span>"
+        rod = f"<span class='send' style='margin-top:0;font-size:30px'>{SAVE}<span>Salve para consultar</span></span>"
     return theme, inner, rod, extra
