@@ -1,0 +1,173 @@
+{
+ "slug": "2027-01-25-avaliacao-de-desempenho",
+ "formato": "carrossel",
+ "data": "2027-01-25T10:00:00",
+ "pilar": "Gestão na prática",
+ "perfil": "RH e dono",
+ "versao": "v2",
+ "mecanica": "mito contra fato (curiosidade da semana) a partir de um pedido de aumento",
+ "legenda": "Avaliação de desempenho: ela pediu aumento e você vai decidir de memória?\n\nNuma equipe pequena, o dono lembra do último mês e do que deu errado. Quem segurou o ano inteiro fica sem argumento, e a decisão vira negociação.\n\nNo carrossel, 4 mitos que deixam a avaliação para depois e um ciclo simples para fazer por semestre: 5 competências, autoavaliação e gestor, comparação das respostas e uma meta com prazo.\n\nNo Moove, a Avaliação de Desempenho tem competências, solicitação de avaliação, relatórios individuais e relatório para o feedback.\n\nTeste 7 dias grátis, sem cartão e sem fidelidade: moovesales.com.br (link na bio).\n\nMande para quem cuida do RH aí.\n\n#avaliacaodedesempenho #gestaodepessoas #rh #lideranca #donodeempresa",
+ "slides": [
+  {
+   "tipo": "capa",
+   "tema": "light",
+   "kicker": "Avaliação de desempenho",
+   "titulo": "Ela pediu aumento. Você vai decidir de memória?",
+   "destaque": "de memória?",
+   "texto": "4 mitos que deixam a decisão no achismo."
+  },
+  {
+   "tipo": "conversa",
+   "tema": "mist",
+   "kicker": "Segunda, 9h",
+   "titulo": "A pergunta que trava a conversa",
+   "grupo": "Júlia Atendimento",
+   "sub": "online",
+   "mensagens": [
+    {
+     "de": "Júlia",
+     "texto": "Cobri as férias de duas pessoas em 2026. Queria falar sobre aumento",
+     "hora": "09:12"
+    },
+    {
+     "eu": true,
+     "texto": "Justo. O que você fez de diferente no ano?",
+     "hora": "09:20"
+    },
+    {
+     "de": "Júlia",
+     "texto": "Você não lembra?",
+     "hora": "09:21"
+    }
+   ]
+  },
+  {
+   "tipo": "versus",
+   "tema": "dark",
+   "kicker": "Mito 1",
+   "titulo": "“Com 8 pessoas, eu vejo tudo”",
+   "antes_titulo": "Mito",
+   "depois_titulo": "Fato",
+   "antes": [
+    "Convivo todo dia, sei quem é bom",
+    "Avaliação é coisa de empresa grande"
+   ],
+   "depois": [
+    "A memória guarda o último mês e o que deu errado",
+    "Na equipe pequena, cada aumento pesa mais no caixa"
+   ]
+  },
+  {
+   "tipo": "item",
+   "tema": "light",
+   "kicker": "Mito 2",
+   "numero": "2",
+   "titulo": "“Avaliar é dar uma nota”",
+   "destaque": "dar uma nota",
+   "texto": "A nota abre a conversa. Feche combinando o que a pessoa vai melhorar e até quando."
+  },
+  {
+   "tipo": "nota",
+   "tema": "deep",
+   "kicker": "Mito 3",
+   "titulo": "“Precisa de 40 critérios.” Comece com 5",
+   "nota_titulo": "Avaliação do atendimento (exemplo)",
+   "data": "Segunda-feira, 25/01",
+   "nota_texto": "1. Resolve sem precisar escalar\n2. Registra o atendimento no sistema\n3. Cumpre o prazo combinado\n4. Ajuda quem chegou depois\n5. Avisa antes de o problema crescer\n\nNotas de 1 a 5, da pessoa e do gestor"
+  },
+  {
+   "tipo": "frase",
+   "tema": "lime",
+   "kicker": "Mito 4: só avalio quando pedem",
+   "frase": "Avaliar só quando pedem aumento vira negociação.",
+   "destaque": "vira negociação"
+  },
+  {
+   "tipo": "passos",
+   "tema": "light",
+   "kicker": "Para salvar",
+   "titulo": "Um ciclo simples por semestre",
+   "passos": [
+    {
+     "icone": "list-checks",
+     "t": "Escolha 5 competências",
+     "d": "Ligadas ao cargo, com exemplo do que é bom"
+    },
+    {
+     "icone": "users",
+     "t": "Pessoa e gestor respondem",
+     "d": "O mesmo questionário, cada um do seu lado"
+    },
+    {
+     "icone": "git-compare",
+     "t": "Compare as respostas",
+     "d": "Onde as notas divergem está a conversa"
+    },
+    {
+     "icone": "flag",
+     "t": "Feche com uma meta",
+     "d": "Um próximo passo, com prazo e registrado"
+    }
+   ]
+  },
+  {
+   "tipo": "tela",
+   "tema": "mist",
+   "kicker": "Avaliação de Desempenho",
+   "titulo": "A avaliação e o relatório ficam no Moove",
+   "destaque": "ficam no Moove",
+   "texto": "Tela com dados de demonstração.",
+   "tela": "evaluations.webp",
+   "recorte": [
+    0.02,
+    0.31,
+    0.34,
+    0.67
+   ],
+   "foco": [
+    0.067,
+    0.754,
+    0.93,
+    0.907
+   ],
+   "pinos": [
+    [
+     0.9,
+     0.31,
+     "Ciclo do semestre"
+    ],
+    [
+     0.6,
+     0.53,
+     "Itens respondidos"
+    ],
+    [
+     0.95,
+     0.83,
+     "Relatório para o feedback"
+    ]
+   ]
+  },
+  {
+   "tipo": "cta",
+   "tema": "dark",
+   "kicker": "Teste 7 dias grátis",
+   "titulo": "Decida o próximo aumento com o histórico na mão",
+   "destaque": "histórico na mão",
+   "texto": "Sem cartão e sem fidelidade.",
+   "botao": "Link na bio",
+   "enviar": "Mande para quem cuida do RH aí"
+  }
+ ],
+ "alt": [
+  "Capa: avaliação de desempenho. Ela pediu aumento, você vai decidir de memória? 4 mitos que deixam a decisão no achismo",
+  "Conversa ilustrativa: a funcionária pede para falar de aumento, o gestor pergunta o que ela fez de diferente e ela responde: você não lembra?",
+  "Mito e fato: com 8 pessoas eu vejo tudo. Fato: a memória guarda o último mês e o que deu errado; na equipe pequena cada aumento pesa mais",
+  "Mito 2: avaliar é dar uma nota. A nota abre a conversa; feche combinando o que a pessoa vai melhorar e até quando",
+  "Mito 3: precisa de 40 critérios. Nota de celular com exemplo de 5 competências para avaliar o atendimento, notas de 1 a 5",
+  "Mito 4: avaliar só quando pedem aumento vira negociação",
+  "Ciclo simples de avaliação de desempenho por semestre em 4 passos para salvar",
+  "Tela real da Avaliação de Desempenho do Moove, com dados de demonstração: ciclo do 1º semestre concluído, 6 de 6 itens respondidos e botão Ver relatório para feedback",
+  "Avaliação de desempenho: decida o próximo aumento com o histórico na mão. Teste grátis, link na bio"
+ ]
+}

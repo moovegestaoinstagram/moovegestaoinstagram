@@ -1,0 +1,175 @@
+{
+ "slug": "2027-01-29-motivos-de-perda",
+ "formato": "carrossel",
+ "data": "2027-01-29T10:00:00",
+ "pilar": "Gestão na prática",
+ "perfil": "comercial",
+ "versao": "v2",
+ "mecanica": "enquete com revelação do número no slide 3 (variação da conta que surpreende)",
+ "legenda": "Motivos de perda de vendas: janeiro fechou. Você sabe por que perdeu o que perdeu?\n\nNa reunião de fechamento, a resposta mais rápida costuma ser “preço”. Na pesquisa da RD Station com 1.445 respondentes, o motivo mais citado foi outro: o cliente que parou de responder (38%). Lead fora do perfil (36%) e preço (35%) vêm logo atrás.\n\nNo carrossel, uma revisão de perdas de 20 minutos para fazer hoje, antes de fevereiro começar.\n\nNo Moove, o botão Perder fica na ficha do negócio, os motivos de perda são cadastrados nas configurações do funil e o topo do CRM mostra quantas perdas e quanto valor saiu.\n\nTeste 7 dias grátis, sem cartão e sem fidelidade: moovesales.com.br (link na bio).\n\nMande para o time comercial.\n\nFonte: RD Station, Panorama de Marketing e Vendas 2026, motivos de perda (múltipla escolha, 1.445 respondentes).\n\n#gestaocomercial #vendasb2b #funildevendas #crm #timedevendas",
+ "slides": [
+  {
+   "tipo": "capa",
+   "tema": "mist",
+   "tipografia": "condensada",
+   "kicker": "Comercial",
+   "titulo": "Janeiro fechou. Por que você perdeu o que perdeu?",
+   "destaque": "Por que",
+   "texto": "Antes de culpar o preço, veja o que a pesquisa diz."
+  },
+  {
+   "tipo": "enquete",
+   "tema": "light",
+   "kicker": "Chute antes de passar",
+   "titulo": "Qual motivo de perda as empresas mais citam?",
+   "opcoes": [
+    "Preço",
+    "Concorrente",
+    "O cliente parou de responder",
+    "Lead fora do perfil"
+   ],
+   "texto": "Responda com a letra nos comentários."
+  },
+  {
+   "tipo": "numero",
+   "tema": "deep",
+   "kicker": "Resposta: C",
+   "numero": "38%",
+   "titulo": "citam o cliente que parou de responder",
+   "chips": [
+    "Lead fora do perfil: 36%",
+    "Preço: 35%",
+    "Concorrente: 28%"
+   ],
+   "texto": "RD Station, Panorama de Marketing e Vendas 2026. 1.445 respondentes, múltipla escolha."
+  },
+  {
+   "tipo": "conversa",
+   "tema": "mist",
+   "kicker": "Reunião de fechamento",
+   "titulo": "Quando tudo vira “preço”",
+   "grupo": "Time Comercial",
+   "sub": "4 participantes",
+   "mensagens": [
+    {
+     "de": "Sandra",
+     "texto": "Por que perdemos a proposta da clínica?",
+     "hora": "17:02"
+    },
+    {
+     "de": "Leo",
+     "texto": "Preço",
+     "hora": "17:03",
+     "cor": "#B45309"
+    },
+    {
+     "de": "Sandra",
+     "texto": "Alguém falou com eles depois do envio?",
+     "hora": "17:04"
+    },
+    {
+     "de": "Leo",
+     "texto": "Mandei mensagem. Não responderam",
+     "hora": "17:09",
+     "cor": "#B45309"
+    }
+   ]
+  },
+  {
+   "tipo": "versus",
+   "tema": "dark",
+   "kicker": "Revisão de perdas",
+   "titulo": "Perda sem motivo não ensina nada",
+   "antes_titulo": "Sem motivo registrado",
+   "depois_titulo": "Com motivo da lista",
+   "antes": [
+    "Cada vendedor explica de um jeito",
+    "O mesmo erro volta no mês seguinte"
+   ],
+   "depois": [
+    "Todo mundo escolhe na mesma lista",
+    "O motivo que mais aparece vira ação"
+   ]
+  },
+  {
+   "tipo": "passos",
+   "tema": "light",
+   "kicker": "Para salvar",
+   "titulo": "Revisão de perdas em 20 minutos",
+   "passos": [
+    {
+     "icone": "list",
+     "t": "Separe as perdas do mês",
+     "d": "Uma linha por negócio, com o valor"
+    },
+    {
+     "icone": "tags",
+     "t": "Agrupe pelo motivo",
+     "d": "Sempre com a mesma lista de motivos"
+    },
+    {
+     "icone": "search",
+     "t": "Abra o maior grupo",
+     "d": "Em que etapa o negócio parou?"
+    },
+    {
+     "icone": "calendar-check",
+     "t": "Um ajuste para fevereiro",
+     "d": "Com responsável e data"
+    }
+   ]
+  },
+  {
+   "tipo": "tela",
+   "tema": "mist",
+   "kicker": "CRM",
+   "titulo": "Ganhou ou perdeu: fica na ficha",
+   "destaque": "fica na ficha",
+   "texto": "Tela com dados de demonstração. Os motivos de perda são cadastrados nas configurações do funil.",
+   "tela": "crm-negocio.webp",
+   "recorte": [
+    0.631,
+    0.082,
+    0.935,
+    0.37
+   ],
+   "foco": [
+    0.375,
+    0.0,
+    0.66,
+    0.19
+   ],
+   "pinos": [
+    [
+     0.52,
+     0.28,
+     "Botão Perder, na ficha do negócio"
+    ],
+    [
+     0.12,
+     0.515,
+     "Etapas do funil, na mesma ficha"
+    ]
+   ]
+  },
+  {
+   "tipo": "cta",
+   "tema": "lime",
+   "kicker": "Teste 7 dias grátis",
+   "titulo": "Feche fevereiro sabendo por que perdeu",
+   "texto": "Sem cartão e sem fidelidade.",
+   "botao": "Link na bio",
+   "enviar": "Mande para o time comercial"
+  }
+ ],
+ "alt": [
+  "Capa: motivos de perda de vendas. Janeiro fechou, por que você perdeu o que perdeu?",
+  "Enquete: qual motivo de perda as empresas mais citam? Preço, concorrente, o cliente parou de responder ou lead fora do perfil",
+  "Número: 38% citam o cliente que parou de responder; lead fora do perfil 36%, preço 35%, concorrente 28%. Fonte RD Station, Panorama de Marketing e Vendas 2026",
+  "Conversa ilustrativa do time comercial: a perda foi atribuída a preço, mas o cliente parou de responder depois da proposta",
+  "Sem motivo registrado cada vendedor explica de um jeito; com a lista de motivos, o motivo mais frequente vira ação",
+  "Revisão de perdas de vendas em 20 minutos, 4 passos para salvar",
+  "Tela real de um negócio no CRM do Moove, com dados de demonstração: botões Ganhar e Perder e as etapas do funil na mesma ficha",
+  "Motivos de perda: feche fevereiro sabendo por que perdeu. Teste grátis, link na bio"
+ ]
+}
