@@ -1,0 +1,181 @@
+{
+ "slug": "2027-02-01-carnaval-trabalha-ou-folga",
+ "formato": "carrossel",
+ "data": "2027-02-01T10:00:00",
+ "pilar": "Gestão na prática",
+ "perfil": "RH e dono",
+ "versao": "v2",
+ "mecanica": "data do calendário com regra que pouca gente sabe (Carnaval não é feriado nacional); A/B do segundo gancho: conversa (01/02) x tabela antes e agora (05/02)",
+ "legenda": "Carnaval 2027 é feriado? Segunda (08/02) e terça (09/02) chegam na semana que vem, e a equipe vai perguntar.\n\nPela lei federal, Carnaval não é feriado nacional. Ele só é feriado onde uma lei local estabelece isso, como no estado do Rio de Janeiro, onde a terça é feriado estadual. Fora desses lugares, o expediente é normal, a não ser que a empresa libere ou a convenção coletiva preveja folga.\n\nSe for liberar, dá para fazer com banco de horas, com acordo de compensação ou por decisão da empresa. Folga dada todo ano sem regra escrita pode acabar entendida como parte do contrato. Antes de decidir, confira também a convenção coletiva da sua categoria.\n\nNo carrossel, os 4 passos para resolver isso até sexta.\n\nNo Ponto do Moove, os feriados ficam em Escalas e Jornadas e o saldo de quem compensar aparece na aba Banco de Horas.\n\nTeste 7 dias grátis, sem cartão e sem fidelidade: moovesales.com.br (link na bio).\n\nMande para quem cuida do RH.\n\nFontes: Lei 9.093/1995 (quem cria feriado); Leis 10.607/2002 e 14.759/2023 (feriados nacionais); Lei estadual 5.243/2008 (RJ); Guia Trabalhista.\n\n#carnaval2027 #departamentopessoal #rh #gestaodepessoas #donodeempresa",
+ "slides": [
+  {
+   "tipo": "capa",
+   "tema": "lime",
+   "kicker": "Carnaval 2027",
+   "titulo": "Segunda de Carnaval: sua equipe trabalha ou folga?",
+   "texto": "08 e 09/02. Decida antes de sexta."
+  },
+  {
+   "tipo": "conversa",
+   "tema": "mist",
+   "kicker": "Sexta-feira, 17h",
+   "titulo": "Se ninguém avisa, cada um decide",
+   "grupo": "Equipe Loja Centro",
+   "sub": "9 participantes",
+   "mensagens": [
+    {
+     "de": "Bruna",
+     "texto": "Segunda e terça de Carnaval é feriado, né?",
+     "hora": "17:04"
+    },
+    {
+     "de": "Caio",
+     "texto": "Acho que é. Vou viajar",
+     "hora": "17:06",
+     "cor": "#B45309"
+    },
+    {
+     "de": "Bruna",
+     "texto": "Alguém confirma se a gente vem?",
+     "hora": "17:11"
+    },
+    {
+     "de": "Caio",
+     "texto": "Ninguém falou nada…",
+     "hora": "17:40",
+     "cor": "#B45309"
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "tema": "deep",
+   "kicker": "O que diz a lei",
+   "numero": "0",
+   "titulo": "feriado nacional no Carnaval",
+   "chips": [
+    "RJ: terça é feriado estadual",
+    "Confira a lei da sua cidade"
+   ],
+   "texto": "Ele não está nas leis de feriados nacionais (10.607/2002 e 14.759/2023)."
+  },
+  {
+   "tipo": "icones",
+   "tema": "light",
+   "kicker": "Vai liberar?",
+   "titulo": "Jeitos de liberar sem desconto",
+   "itens": [
+    {
+     "icone": "clock",
+     "t": "Banco de horas",
+     "d": "As horas voltam depois, pelo acordo"
+    },
+    {
+     "icone": "calendar-sync",
+     "t": "Compensação",
+     "d": "Horas a mais em outros dias"
+    },
+    {
+     "icone": "gift",
+     "t": "Folga dada",
+     "d": "Decisão da empresa, por escrito"
+    },
+    {
+     "icone": "file-text",
+     "t": "Convenção coletiva",
+     "d": "Pode já prever a folga"
+    }
+   ]
+  },
+  {
+   "tipo": "versus",
+   "tema": "dark",
+   "kicker": "Todo ano",
+   "titulo": "Folga sem regra vira problema",
+   "antes_titulo": "Sem aviso",
+   "depois_titulo": "Com regra escrita",
+   "antes": [
+    "Cada um entende uma coisa",
+    "Folga dada todo ano pode virar parte do contrato"
+   ],
+   "depois": [
+    "Todos sabem antes de sexta",
+    "A folga fica registrada no ponto"
+   ]
+  },
+  {
+   "tipo": "passos",
+   "tema": "mist",
+   "kicker": "Checklist do RH",
+   "titulo": "Resolva o Carnaval em 4 passos",
+   "passos": [
+    {
+     "icone": "map-pin",
+     "t": "Veja se há lei no estado ou na cidade",
+     "d": "No RJ, a terça é feriado estadual"
+    },
+    {
+     "icone": "file-text",
+     "t": "Leia a convenção coletiva",
+     "d": "Ela pode prever a folga"
+    },
+    {
+     "icone": "list-checks",
+     "t": "Escolha a regra",
+     "d": "Expediente, banco de horas, compensação ou folga dada"
+    },
+    {
+     "icone": "megaphone",
+     "t": "Avise por escrito até sexta",
+     "d": "E lance a regra no ponto"
+    }
+   ]
+  },
+  {
+   "tipo": "tela",
+   "tema": "light",
+   "kicker": "Ponto Eletrônico",
+   "titulo": "No Ponto, feriado e saldo têm aba própria",
+   "destaque": "aba própria",
+   "texto": "Tela com dados de demonstração. Os feriados ficam em Escalas e Jornadas.",
+   "tela": "ponto.webp",
+   "recorte": [
+    0.6,
+    0.1,
+    0.83,
+    0.32
+   ],
+   "pinos": [
+    [
+     0.28,
+     0.45,
+     "Escalas e Jornadas, onde ficam os feriados"
+    ],
+    [
+     0.77,
+     0.45,
+     "Banco de Horas, com o saldo de cada pessoa"
+    ]
+   ]
+  },
+  {
+   "tipo": "cta",
+   "tema": "dark",
+   "kicker": "Teste 7 dias grátis",
+   "titulo": "Lance o feriado no Ponto e veja o saldo de cada um",
+   "texto": "Sem cartão e sem fidelidade.",
+   "botao": "Link na bio",
+   "enviar": "Mande para quem cuida do RH"
+  }
+ ],
+ "alt": [
+  "Capa: Carnaval 2027 é feriado? Segunda de Carnaval, sua equipe trabalha ou folga? 08 e 09/02, decida antes de sexta",
+  "Conversa ilustrativa de equipe perguntando na sexta se segunda e terça de Carnaval são feriado, sem resposta da empresa",
+  "Número: zero feriado nacional no Carnaval; no Rio de Janeiro a terça é feriado estadual e cidades podem ter lei própria",
+  "Jeitos de liberar a equipe no Carnaval sem desconto: banco de horas, compensação, folga dada pela empresa e convenção coletiva",
+  "Folga de Carnaval sem regra x com regra escrita: folga dada todo ano pode virar parte do contrato; com regra, todos sabem antes de sexta",
+  "Quatro passos para resolver o Carnaval na empresa: lei local, convenção coletiva, regra escolhida e aviso por escrito",
+  "Tela real do Ponto Eletrônico do Moove com dados de demonstração: abas Escalas e Jornadas e Banco de Horas",
+  "Carnaval no ponto eletrônico: lance o feriado no Ponto e veja o saldo de cada um. Teste grátis, link na bio"
+ ]
+}

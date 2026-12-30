@@ -1,0 +1,165 @@
+{
+ "slug": "2027-02-05-vendedor-levou-os-clientes",
+ "formato": "carrossel",
+ "data": "2027-02-05T10:00:00",
+ "pilar": "Gestão na prática",
+ "perfil": "dono e gestor comercial",
+ "versao": "v2",
+ "mecanica": "curiosidade da semana: antes e agora (1997 x 2027) em tabela no slide 2; A/B do segundo gancho: tabela (05/02) x conversa (01/02)",
+ "legenda": "Vendedor saiu da empresa e levou os clientes no WhatsApp? Em 1997 ele levava a agenda de papel.\n\nO problema é o mesmo de 30 anos atrás: a conversa com o cliente fica no celular do vendedor. Quando ele sai, o cliente volta a escrever e quem responde não sabe o que foi combinado.\n\nNo carrossel, a lista para conferir antes de alguém sair do time comercial.\n\nNo Moove, o WhatsApp é conectado como canal da empresa, com os membros que você escolhe. A caixa de entrada separa as conversas abertas, as suas e as não atribuídas. Quando alguém sai, o acesso é desativado (não apagado) e você revisa quem assume cada cliente.\n\nTeste 7 dias grátis, sem cartão e sem fidelidade: moovesales.com.br (link na bio).\n\nMande para quem cuida do comercial.\n\n#gestaocomercial #whatsappbusiness #crm #timedevendas #donodeempresa",
+ "slides": [
+  {
+   "tipo": "capa",
+   "tema": "light",
+   "kicker": "Antes e agora",
+   "titulo": "O vendedor saiu e levou os clientes no WhatsApp.",
+   "destaque": "levou os clientes",
+   "texto": "Em 1997, ele levava a agenda de papel."
+  },
+  {
+   "tipo": "tabela",
+   "tema": "mist",
+   "kicker": "30 anos depois",
+   "titulo": "30 anos depois, o cliente ainda sai com o vendedor.",
+   "colunas": [
+    "",
+    "1997",
+    "2027"
+   ],
+   "linhas": [
+    [
+     "Onde ficam os clientes",
+     "Agenda de papel",
+     "WhatsApp pessoal"
+    ],
+    [
+     "Quando o vendedor sai",
+     "Leva a agenda",
+     "Leva o celular"
+    ],
+    [
+     "O que fica na empresa",
+     "A gaveta vazia",
+     "Um contato sem histórico"
+    ]
+   ],
+   "salvar": false
+  },
+  {
+   "tipo": "conversa",
+   "tema": "light",
+   "kicker": "No número geral da empresa",
+   "titulo": "O cliente não sabe que ele saiu",
+   "grupo": "Clínica Bem Estar",
+   "sub": "cliente",
+   "mensagens": [
+    {
+     "de": "Cliente",
+     "texto": "Oi, o Rafael tinha ficado de me mandar o orçamento",
+     "hora": "09:12"
+    },
+    {
+     "eu": true,
+     "texto": "O Rafael saiu da empresa. Qual orçamento?",
+     "hora": "09:40"
+    },
+    {
+     "de": "Cliente",
+     "texto": "Vou ter que explicar tudo de novo?",
+     "hora": "09:41"
+    }
+   ]
+  },
+  {
+   "tipo": "nota",
+   "tema": "mist",
+   "kicker": "Bastidor",
+   "titulo": "O que saiu junto com ele",
+   "nota_titulo": "Rafael: o que foi junto",
+   "nota_texto": "As conversas com os clientes\nO que ele prometeu em cada uma\nOs orçamentos que estavam para sair\nQuem pediu retorno depois do Carnaval",
+   "data": "Sexta-feira, 18:20"
+  },
+  {
+   "tipo": "versus",
+   "tema": "dark",
+   "kicker": "Onde fica a conversa",
+   "titulo": "Número da pessoa x canal da empresa",
+   "antes_titulo": "No número do vendedor",
+   "depois_titulo": "No canal da empresa",
+   "antes": [
+    "A conversa sai junto com ele",
+    "Ninguém vê o que foi prometido"
+   ],
+   "depois": [
+    "A conversa fica na caixa da empresa",
+    "Quem assume lê o que já foi dito"
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "tema": "light",
+   "kicker": "Para salvar",
+   "titulo": "Antes de alguém sair do comercial",
+   "itens": [
+    "As conversas estão no número da empresa?",
+    "Cada negócio aberto tem o próximo passo anotado?",
+    "Já está definido quem assume cada cliente?",
+    "O acesso vai ser desativado, sem apagar nada?"
+   ]
+  },
+  {
+   "tipo": "tela",
+   "tema": "mist",
+   "kicker": "WhatsApp no Moove",
+   "titulo": "A conversa fica na caixa da empresa",
+   "destaque": "caixa da empresa",
+   "texto": "Tela com dados de demonstração.",
+   "tela": "whatsapp.webp",
+   "recorte": [
+    0.0,
+    0.05,
+    0.28,
+    0.33
+   ],
+   "pinos": [
+    [
+     0.85,
+     0.3,
+     "Todos os canais da empresa numa caixa só"
+    ],
+    [
+     0.73,
+     0.8,
+     "Filtro de conversas não atribuídas"
+    ]
+   ]
+  },
+  {
+   "tipo": "frase",
+   "tema": "lime",
+   "frase": "O cliente é da empresa. A conversa também precisa ser.",
+   "destaque": "A conversa também",
+   "assinatura": "Moove Gestão"
+  },
+  {
+   "tipo": "cta",
+   "tema": "deep",
+   "kicker": "Teste 7 dias grátis",
+   "titulo": "Quem sai leva o crachá. As conversas ficam na empresa.",
+   "texto": "Sem cartão e sem fidelidade.",
+   "botao": "Link na bio",
+   "enviar": "Mande para quem cuida do comercial"
+  }
+ ],
+ "alt": [
+  "Capa: o vendedor saiu da empresa e levou os clientes no WhatsApp; em 1997, ele levava a agenda de papel",
+  "Tabela 1997 x 2027: os clientes ficavam na agenda de papel e hoje no WhatsApp pessoal; na empresa sobra a gaveta vazia ou um contato sem histórico",
+  "Conversa ilustrativa: cliente pede o orçamento ao vendedor que saiu da empresa e teria de explicar tudo de novo",
+  "Nota de celular: o que saiu com o vendedor, as conversas, as promessas, os orçamentos e os retornos pedidos",
+  "Número do vendedor x canal da empresa: no canal da empresa a conversa fica e quem assume lê o histórico",
+  "Checklist para salvar: antes de alguém sair do time comercial, conversas no número da empresa, próximo passo anotado, quem assume e acesso desativado",
+  "Tela real do WhatsApp no Moove com dados de demonstração: caixa com todos os canais e filtro de conversas não atribuídas",
+  "Frase: o cliente é da empresa, a conversa também precisa ser",
+  "Quem sai leva o crachá, as conversas ficam na empresa. Teste grátis, link na bio, mande para quem cuida do comercial"
+ ]
+}
